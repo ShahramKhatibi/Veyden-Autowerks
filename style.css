@@ -1,0 +1,514 @@
+:root {
+  --color-accent: #ff0209;
+  --color-header: rgba(217, 217, 217, 0.75);
+  --primary-color: #000;
+  --secondary-color: #fff;
+  --heading-font: "Oswald";
+  --footer-accent: #d9d9d9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", sans-serif;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Oswald", sans-serif;
+}
+
+/*=====================================Header Section===================================*/
+
+.heroLayout {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0 auto;
+}
+
+.heroImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 226px;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.headerLayout {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  background: var(--color-header);
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  line-height: 0.9;
+  padding: 2rem;
+}
+
+.mainTitle {
+  font-size: clamp(2rem, 6vw, 7rem);
+  text-decoration: none;
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.subTitle {
+  color: var(--secondary-color);
+  font-size: 2rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  margin: 0;
+  text-align: end;
+}
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: end;
+  gap: 1rem;
+  padding-right: 3rem;
+}
+
+.mainNavList {
+  display: flex;
+  gap: 5rem;
+}
+
+.mainNavList li {
+  list-style: none;
+}
+
+.mainNavList a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-family: var(--heading-font);
+  font-size: 1.75rem;
+  font-weight: 350;
+  transition: all 0.2s ease-in;
+}
+
+.mainNavList a:hover {
+  color: var(--secondary-color);
+}
+
+.labelAppointment {
+  background: var(--color-accent);
+  padding-inline: 2rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.labelAppointment:hover {
+  background-color: #be1218;
+}
+
+.labelAppointment:active {
+  background: transparent;
+}
+
+.labelAppointment a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-family: var(--heading-font);
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/*=============================lower Header section===================*/
+.banner {
+  display: flex;
+  background: var(--primary-color);
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 3rem;
+}
+
+.bannerLabel {
+  color: var(--secondary-color);
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin: 0;
+  text-transform: uppercase;
+  font-weight: 300;
+  font-family: var(--heading-font);
+}
+
+.banner a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-size: 2rem;
+  letter-spacing: 0.25rem;
+  font-weight: 300;
+  font-family: var(--heading-font);
+  transition: all 0.2s ease;
+  transform: translateX(0);
+}
+
+.banner a:hover {
+  transform: translateX(-4px);
+}
+
+.lowerBanner {
+  display: flex;
+  align-items: center;
+  width: min(100%, 50ch);
+  justify-content: center;
+}
+
+.lowerBanner h1 {
+  color: var(--secondary-color);
+  font-size: clamp(3rem, 8vw, 15rem);
+  font-weight: 300;
+  font-family: "Inter";
+  text-transform: uppercase;
+  letter-spacing: clamp(0.25rem, 2.4vw, 4.5rem);
+  margin: 0;
+  line-height: 0.9;
+}
+
+.lowerBanner img {
+  width: clamp(20px, 4vw, 5rem);
+  height: auto;
+}
+
+/*=============================about section===================*/
+
+.about {
+  background: var(--primary-color);
+  min-height: 100dvh;
+  width: 100%;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-inline: 2rem;
+}
+
+.aboutLeft,
+.aboutRight {
+  width: 50%;
+}
+
+.aboutRight {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+
+.aboutLeft {
+  display: flex;
+  justify-content: start;
+}
+
+.aboutLeft h2 {
+  color: var(--secondary-color);
+  font-size: clamp(7rem, 10vw, 12rem);
+  width: 8ch;
+  font-family: var(--heading-font);
+  font-weight: 350;
+  margin: 0;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.germanPeriod {
+  color: var(--color-accent);
+}
+
+.aboutRight p {
+  color: var(--secondary-color);
+  width: 40ch;
+  font-family: "Inter";
+  text-transform: uppercase;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 4rem;
+  padding-block: 1rem;
+  align-items: center;
+}
+
+.socialIcons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.socialIcons img {
+  width: clamp(20px, 6vw, 90px);
+}
+
+.miniNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 20rem;
+}
+
+.miniNav a {
+  text-decoration: none;
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-family: "Inter";
+  transition: all 0.1s ease;
+}
+
+.miniNav a:hover {
+  color: var(--footer-accent);
+}
+
+.miniNavList {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  gap: 2rem;
+  margin: 0;
+}
+
+.miniNavList li {
+  list-style: none;
+}
+
+.miniNavList a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  font-size: 1.75rem;
+  letter-spacing: 0.25rem;
+  font-family: var(--heading-font);
+}
+
+.hours {
+  display: flex;
+  flex-direction: column;
+  background: var(--footer-accent);
+  padding-inline: 2rem;
+  padding-block: 0.25rem;
+  align-items: center;
+}
+
+.hours h3 {
+  margin: 0;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-family: "Inter";
+  font-size: 1.5rem;
+}
+
+.daysTime {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+}
+
+.daysTime li {
+  list-style: none;
+  font-size: 1.25rem;
+}
+
+.daysTime li span {
+  padding-inline: 0.5rem;
+}
+
+.days {
+  text-transform: uppercase;
+}
+
+/*===========================================Services Page=======================================*/
+
+.lowerCTA {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  color: var(--footer-accent);
+  width: 100%;
+  padding-inline: 4rem;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.lowerCTA p {
+  width: 55ch;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-family: "Inter";
+  line-height: 0.9;
+  margin: 0;
+}
+
+.services {
+  background: #999999a8;
+  height: auto;
+}
+
+.servicesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+
+  min-height: 60dvh;
+}
+
+.servicesOne {
+  display: flex;
+}
+
+.servicesImage {
+  width: 30%;
+  height: auto;
+}
+
+.servicesImage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.servicesItem {
+  background: var(--primary-color);
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 2rem;
+  padding-block: 1rem;
+  justify-content: center;
+}
+
+.servicesItem.textBackground {
+  background: var(--secondary-color);
+}
+
+.servicesItem.textBackground h3 {
+  color: var(--primary-color);
+}
+
+.servicesItem.textBackground li {
+  color: var(--primary-color);
+  font-weight: 300;
+}
+
+.servicesItem h3 {
+  color: var(--secondary-color);
+  font-family: var(--heading-font);
+  font-size: clamp(1rem, 4vw, 3rem);
+  margin: 0;
+  text-transform: uppercase;
+  font-weight: 300;
+  letter-spacing: 0.25rem;
+}
+
+.servicesList {
+  color: var(--secondary-color);
+  list-style: none;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.servicesList li {
+  font-size: clamp(1.25rem, 2vw, 2rem);
+  font-family: var(--heading-font);
+  font-weight: 200;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+}
+
+.contactInfo {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contactInfo h1 {
+  font-size: 5rem;
+  text-transform: capitalize;
+  color: var(--secondary-color);
+  width: 100%;
+}
+
+.contactContainer {
+  display: flex;
+  gap: 5rem;
+}
+
+.addressLabel,
+.phoneLabel,
+.emailLabel {
+  background: rgba(0, 0, 0, 0.9);
+  width: 400px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  gap: 2.5rem;
+  transition: all 0.2s ease;
+}
+
+.addressLabel,
+.phoneLabel,
+.emailLabel,
+a {
+  color: var(--footer-accent);
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+.addressLabel:hover,
+.phoneLabel:hover,
+.emailLabel:hover {
+  background: rgba(0, 0, 0, 1);
+}
